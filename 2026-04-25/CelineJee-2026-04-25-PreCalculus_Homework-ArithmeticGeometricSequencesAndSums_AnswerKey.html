@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Answer Key — Pre-Calculus Homework: Arithmetic & Geometric Sequences and Series — Celine Jee (2026-04-25)</title>
+<script>
+window.MathJax = {
+    tex: { inlineMath: [['$','$'], ['\\(','\\)']] },
+    startup: { ready: () => { MathJax.startup.defaultReady(); } }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>
+/* base-print.css */
+@page { size: letter; margin: 0.5in; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fafafa; }
+body { font-family: 'Century Schoolbook', 'Times New Roman', serif; color: #000; }
+.page { max-width: 720px; margin: 0 auto; padding: 70px 50px 40px 50px; background: #fff; }
+.page-break { page-break-before: always; break-before: page; }
+@media print {
+    html, body { background: #fff; }
+    .page { max-width: none; padding: 0.7in 0.6in 0.5in 0.6in; margin: 0; box-shadow: none; }
+    .problem, .answer-block, .reminder, .parent-note, .example, .word-problem { page-break-inside: avoid; break-inside: avoid; }
+    .part-header, .directions, .problem-header, h1, h2, h3 { page-break-after: avoid; break-after: avoid; }
+    .page-break { page-break-before: always; break-before: page; }
+}
+
+/* theme-girl.css */
+:root {
+    --color-primary: #c2185b;
+    --color-primary-dark: #880e4f;
+    --color-accent: #7b1fa2;
+    --color-header-border: #c2185b;
+    --color-final-answer: #2e7d32;
+    --color-warning: #d84315;
+    --color-tag-bg: transparent;
+    --color-tag-border: #c2185b;
+    --color-tag-text: #c2185b;
+    --color-muted: #555;
+    --color-rule: #ccc;
+}
+
+/* level-high.css */
+body { font-family: 'Source Serif Pro', 'Georgia', 'Times New Roman', serif; font-size: 10pt; line-height: 1.55; }
+h1, h2, h3, .part-header { font-family: 'Libre Baskerville', 'Georgia', serif; }
+.header { text-align: center; padding-bottom: 10px; margin-bottom: 16px; border-bottom: 2px solid var(--color-header-border); }
+.school-name { font-size: 9pt; letter-spacing: 4px; color: var(--color-primary); font-weight: bold; }
+.subject-tag, .key-tag { display: inline-block; padding: 2px 10px; font-size: 8pt; letter-spacing: 2px; margin: 5px 3px 7px 3px; font-weight: bold; }
+.subject-tag { border: 1.5px solid var(--color-primary); color: var(--color-primary); }
+.key-tag { border: 1.5px solid var(--color-warning); color: var(--color-warning); }
+h1 { font-size: 15pt; margin: 6px 0 8px 0; font-weight: bold; line-height: 1.3; }
+.info { display: flex; justify-content: space-between; font-size: 10pt; margin-top: 6px; }
+.standard { font-size: 8pt; font-style: italic; margin-top: 4px; color: var(--color-muted); }
+.part-header { font-size: 13pt; font-weight: bold; color: var(--color-primary); margin: 18px 0 6px 0; padding-bottom: 3px; border-bottom: 1.5px solid var(--color-primary); }
+.footer { text-align: center; font-size: 8pt; color: #666; border-top: 1px solid var(--color-rule); margin-top: 20px; padding-top: 6px; }
+
+.answer-block { margin: 12px 0; padding: 9px 13px; border: 1px solid #ddd; border-radius: 4px; }
+.problem-header { font-weight: bold; color: var(--color-primary); font-size: 11pt; margin-bottom: 5px; }
+.problem-text { font-size: 9.5pt; padding: 5px 9px; background: #f7f7f7; border-left: 3px solid #bbb; margin-bottom: 6px; line-height: 1.5; }
+.concept-tag { display: inline-block; font-size: 8pt; padding: 1px 7px; margin: 2px 3px 5px 0; border: 1px solid var(--color-tag-border); color: var(--color-tag-text); border-radius: 10px; }
+.solution { margin: 5px 0; padding-left: 8px; border-left: 3px solid var(--color-final-answer); }
+.solution-step { margin: 3px 0; font-size: 9.5pt; line-height: 1.55; }
+.final-answer { display: inline-block; border: 2px solid var(--color-final-answer); color: var(--color-final-answer); font-weight: bold; padding: 3px 11px; border-radius: 4px; margin-top: 5px; font-size: 10.5pt; }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+<div class="header">
+    <div class="school-name">NEWTON SCHOOL</div>
+    <div class="subject-tag">PRE-CALCULUS</div>
+    <span class="key-tag">ANSWER KEY</span>
+    <h1>Arithmetic &amp; Geometric Sequences and Series:<br>Explicit Rules &amp; Finite Sums</h1>
+    <div class="info">
+        <span><strong>Student:</strong> Celine Jee</span>
+        <span><strong>Date:</strong> 2026-04-25</span>
+    </div>
+    <div class="standard"><strong>Standard:</strong> CCSS.MATH.CONTENT.HSF-BF.A.2 / HSA-SSE.B.4 — Arithmetic / geometric explicit rules and finite series sums.</div>
+</div>
+
+<!-- ============================ PART A ============================ -->
+<div class="part-header">Part A — Arithmetic Sequences (Find the Rule and \(a_{20}\))</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 1</div>
+    <div class="problem-text">\(12,\; 20,\; 28,\; 36,\; \ldots\) — find \(a_n\) and \(a_{20}\).</div>
+    <span class="concept-tag">Arithmetic</span>
+    <span class="concept-tag">Common Difference</span>
+    <div class="solution">
+        <div class="solution-step">Identify: \(a_1 = 12,\; d = 20 - 12 = 8\).</div>
+        <div class="solution-step">Explicit rule: \(a_n = a_1 + (n-1)d = 12 + 8(n-1) = 8n + 4\).</div>
+        <div class="solution-step">\(a_{20} = 8(20) + 4 = 160 + 4 = 164\).</div>
+    </div>
+    <div class="final-answer">\(a_n = 8n + 4,\;\; a_{20} = 164\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 2</div>
+    <div class="problem-text">\(7,\; 12,\; 17,\; 22,\; \ldots\) — find \(a_n\) and \(a_{20}\).</div>
+    <span class="concept-tag">Arithmetic</span>
+    <div class="solution">
+        <div class="solution-step">\(a_1 = 7,\; d = 5\).</div>
+        <div class="solution-step">\(a_n = 7 + 5(n-1) = 5n + 2\).</div>
+        <div class="solution-step">\(a_{20} = 5(20) + 2 = 102\).</div>
+    </div>
+    <div class="final-answer">\(a_n = 5n + 2,\;\; a_{20} = 102\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 3</div>
+    <div class="problem-text">\(51,\; 48,\; 45,\; 42,\; \ldots\) — find \(a_n\) and \(a_{20}\).</div>
+    <span class="concept-tag">Arithmetic</span>
+    <span class="concept-tag">Negative \(d\)</span>
+    <div class="solution">
+        <div class="solution-step">\(a_1 = 51,\; d = -3\) (sequence is decreasing).</div>
+        <div class="solution-step">\(a_n = 51 + (-3)(n-1) = 51 - 3n + 3 = -3n + 54\).</div>
+        <div class="solution-step">\(a_{20} = -3(20) + 54 = -60 + 54 = -6\).</div>
+    </div>
+    <div class="final-answer">\(a_n = -3n + 54,\;\; a_{20} = -6\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 4</div>
+    <div class="problem-text">\(86,\; 79,\; 72,\; 65,\; \ldots\) — find \(a_n\) and \(a_{20}\).</div>
+    <span class="concept-tag">Arithmetic</span>
+    <span class="concept-tag">Negative \(d\)</span>
+    <div class="solution">
+        <div class="solution-step">\(a_1 = 86,\; d = -7\).</div>
+        <div class="solution-step">\(a_n = 86 - 7(n-1) = -7n + 93\).</div>
+        <div class="solution-step">\(a_{20} = -7(20) + 93 = -140 + 93 = -47\).</div>
+    </div>
+    <div class="final-answer">\(a_n = -7n + 93,\;\; a_{20} = -47\)</div>
+</div>
+
+</div>
+
+<!-- ============================ PAGE 2 ============================ -->
+<div class="page page-break">
+
+<!-- ============================ PART B ============================ -->
+<div class="part-header">Part B — Geometric Sequences (Find the Rule and \(a_8\))</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 5</div>
+    <div class="problem-text">\(a_1 = 5,\; r = 3\) — find \(a_n\) and \(a_8\).</div>
+    <span class="concept-tag">Geometric</span>
+    <span class="concept-tag">Common Ratio</span>
+    <div class="solution">
+        <div class="solution-step">Explicit rule: \(a_n = a_1 \cdot r^{\,n-1} = 5 \cdot 3^{\,n-1}\).</div>
+        <div class="solution-step">\(a_8 = 5 \cdot 3^7 = 5 \cdot 2187 = 10{,}935\).</div>
+    </div>
+    <div class="final-answer">\(a_n = 5 \cdot 3^{\,n-1},\;\; a_8 = 10{,}935\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 6</div>
+    <div class="problem-text">\(a_1 = 4,\; r = 2\) — find \(a_n\) and \(a_8\).</div>
+    <span class="concept-tag">Geometric</span>
+    <div class="solution">
+        <div class="solution-step">\(a_n = 4 \cdot 2^{\,n-1}\).</div>
+        <div class="solution-step">\(a_8 = 4 \cdot 2^7 = 4 \cdot 128 = 512\).</div>
+    </div>
+    <div class="final-answer">\(a_n = 4 \cdot 2^{\,n-1},\;\; a_8 = 512\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 7</div>
+    <div class="problem-text">\(a_1 = 192,\; r = \tfrac{1}{2}\) — find \(a_n\) and \(a_8\).</div>
+    <span class="concept-tag">Geometric</span>
+    <span class="concept-tag">Decay (\(|r|<1\))</span>
+    <div class="solution">
+        <div class="solution-step">\(a_n = 192 \cdot \left(\dfrac{1}{2}\right)^{\!n-1}\).</div>
+        <div class="solution-step">\(a_8 = 192 \cdot \left(\dfrac{1}{2}\right)^{\!7} = \dfrac{192}{128} = \dfrac{3}{2} = 1.5\).</div>
+    </div>
+    <div class="final-answer">\(a_n = 192 \cdot \left(\tfrac{1}{2}\right)^{n-1},\;\; a_8 = \tfrac{3}{2}\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 8</div>
+    <div class="problem-text">\(a_1 = 6,\; r = -2\) — find \(a_n\) and \(a_8\).</div>
+    <span class="concept-tag">Geometric</span>
+    <span class="concept-tag">Negative Ratio</span>
+    <div class="solution">
+        <div class="solution-step">\(a_n = 6 \cdot (-2)^{\,n-1}\).</div>
+        <div class="solution-step">\(a_8 = 6 \cdot (-2)^7 = 6 \cdot (-128) = -768\). <em>(Sign alternates because \(r < 0\); since \(n-1=7\) is odd, the term is negative.)</em></div>
+    </div>
+    <div class="final-answer">\(a_n = 6 \cdot (-2)^{\,n-1},\;\; a_8 = -768\)</div>
+</div>
+
+</div>
+
+<!-- ============================ PAGE 3 ============================ -->
+<div class="page page-break">
+
+<!-- ============================ PART C ============================ -->
+<div class="part-header">Part C — Find the Rule from Given Terms</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 9</div>
+    <div class="problem-text">Arithmetic: \(a_5 = 41,\; a_{10} = 96\). Find \(a_n\).</div>
+    <span class="concept-tag">System of 2 Equations</span>
+    <span class="concept-tag">Subtraction Trick</span>
+    <div class="solution">
+        <div class="solution-step">Set up two equations:</div>
+        <div class="solution-step">&nbsp;&nbsp;\(a_1 + 4d = 41\) and \(a_1 + 9d = 96\).</div>
+        <div class="solution-step">Subtract: \(5d = 55 \Rightarrow d = 11\).</div>
+        <div class="solution-step">Plug back: \(a_1 = 41 - 4(11) = 41 - 44 = -3\).</div>
+        <div class="solution-step">\(a_n = -3 + 11(n-1) = 11n - 14\).</div>
+    </div>
+    <div class="final-answer">\(a_n = 11n - 14\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 10</div>
+    <div class="problem-text">Arithmetic: \(a_7 = 58,\; a_{11} = 94\). Find \(a_n\).</div>
+    <span class="concept-tag">System of 2 Equations</span>
+    <div class="solution">
+        <div class="solution-step">\(a_1 + 6d = 58\) and \(a_1 + 10d = 94\).</div>
+        <div class="solution-step">Subtract: \(4d = 36 \Rightarrow d = 9\).</div>
+        <div class="solution-step">\(a_1 = 58 - 6(9) = 58 - 54 = 4\).</div>
+        <div class="solution-step">\(a_n = 4 + 9(n-1) = 9n - 5\).</div>
+    </div>
+    <div class="final-answer">\(a_n = 9n - 5\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 11</div>
+    <div class="problem-text">Geometric: \(a_2 = 28,\; a_5 = 1792\). Find \(a_n\).</div>
+    <span class="concept-tag">Geometric System</span>
+    <span class="concept-tag">Division Trick</span>
+    <div class="solution">
+        <div class="solution-step">\(a_1 \cdot r = 28\) and \(a_1 \cdot r^4 = 1792\).</div>
+        <div class="solution-step">Divide the second by the first: \(\dfrac{a_1 r^4}{a_1 r} = \dfrac{1792}{28} \Rightarrow r^3 = 64 \Rightarrow r = 4\).</div>
+        <div class="solution-step">\(a_1 = \dfrac{28}{4} = 7\).</div>
+        <div class="solution-step">\(a_n = 7 \cdot 4^{\,n-1}\).</div>
+    </div>
+    <div class="final-answer">\(a_n = 7 \cdot 4^{\,n-1}\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 12</div>
+    <div class="problem-text">Geometric: \(a_2 = 6,\; a_5 = 162\). Find \(a_n\).</div>
+    <span class="concept-tag">Geometric System</span>
+    <div class="solution">
+        <div class="solution-step">\(a_1 r = 6\) and \(a_1 r^4 = 162\).</div>
+        <div class="solution-step">Divide: \(r^3 = \dfrac{162}{6} = 27 \Rightarrow r = 3\).</div>
+        <div class="solution-step">\(a_1 = \dfrac{6}{3} = 2\).</div>
+        <div class="solution-step">\(a_n = 2 \cdot 3^{\,n-1}\).</div>
+    </div>
+    <div class="final-answer">\(a_n = 2 \cdot 3^{\,n-1}\)</div>
+</div>
+
+</div>
+
+<!-- ============================ PAGE 4 ============================ -->
+<div class="page page-break">
+
+<!-- ============================ PART D ============================ -->
+<div class="part-header">Part D — Arithmetic Series (Finite Sums)</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 13</div>
+    <div class="problem-text">\(\displaystyle\sum_{i=1}^{20}(3i+5)\)</div>
+    <span class="concept-tag">Arithmetic Series</span>
+    <span class="concept-tag">\(S_n=\frac{n(a_1+a_n)}{2}\)</span>
+    <div class="solution">
+        <div class="solution-step">Find first and last terms: \(a_1 = 3(1)+5 = 8,\;\; a_{20} = 3(20)+5 = 65\).</div>
+        <div class="solution-step">\(S_{20} = \dfrac{20(8 + 65)}{2} = 10 \cdot 73 = 730\).</div>
+    </div>
+    <div class="final-answer">\(S_{20} = 730\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 14</div>
+    <div class="problem-text">\(\displaystyle\sum_{i=1}^{12}(6i-2)\)</div>
+    <span class="concept-tag">Arithmetic Series</span>
+    <div class="solution">
+        <div class="solution-step">\(a_1 = 6(1)-2 = 4,\;\; a_{12} = 6(12)-2 = 70\).</div>
+        <div class="solution-step">\(S_{12} = \dfrac{12(4 + 70)}{2} = 6 \cdot 74 = 444\).</div>
+    </div>
+    <div class="final-answer">\(S_{12} = 444\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 15</div>
+    <div class="problem-text">\(\displaystyle\sum_{i=1}^{23}(-4i-1)\)</div>
+    <span class="concept-tag">Arithmetic Series</span>
+    <span class="concept-tag">Negative Sum</span>
+    <div class="solution">
+        <div class="solution-step">\(a_1 = -4(1)-1 = -5,\;\; a_{23} = -4(23)-1 = -93\).</div>
+        <div class="solution-step">\(S_{23} = \dfrac{23(-5 + (-93))}{2} = \dfrac{23(-98)}{2} = 23 \cdot (-49) = -1127\).</div>
+    </div>
+    <div class="final-answer">\(S_{23} = -1127\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 16</div>
+    <div class="problem-text">\(1 + 2 + 3 + \cdots + 100\) &nbsp; <em>(Gauss).</em></div>
+    <span class="concept-tag">Arithmetic Series</span>
+    <span class="concept-tag">Gauss's Trick</span>
+    <div class="solution">
+        <div class="solution-step">\(a_1 = 1,\;\; a_{100} = 100,\;\; n = 100\).</div>
+        <div class="solution-step">\(S_{100} = \dfrac{100(1 + 100)}{2} = 50 \cdot 101 = 5050\).</div>
+        <div class="solution-step"><em>Pair-up insight: 1+100, 2+99, 3+98, ... 50 pairs each summing to 101.</em></div>
+    </div>
+    <div class="final-answer">\(S_{100} = 5050\)</div>
+</div>
+
+</div>
+
+<!-- ============================ PAGE 5 ============================ -->
+<div class="page page-break">
+
+<!-- ============================ PART E ============================ -->
+<div class="part-header">Part E — Geometric Series (Finite Sums)</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 17</div>
+    <div class="problem-text">\(\displaystyle\sum_{k=1}^{10} 4 \cdot 3^{\,k-1}\)</div>
+    <span class="concept-tag">Geometric Series</span>
+    <span class="concept-tag">\(S_n=a_1\frac{1-r^n}{1-r}\)</span>
+    <div class="solution">
+        <div class="solution-step">Identify: \(a_1 = 4,\;\; r = 3,\;\; n = 10\).</div>
+        <div class="solution-step">\(S_{10} = 4 \cdot \dfrac{1 - 3^{10}}{1 - 3} = 4 \cdot \dfrac{1 - 59049}{-2} = 4 \cdot \dfrac{-59048}{-2} = 4 \cdot 29524\).</div>
+        <div class="solution-step">\(S_{10} = 118{,}096\).</div>
+    </div>
+    <div class="final-answer">\(S_{10} = 118{,}096\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 18</div>
+    <div class="problem-text">\(\displaystyle\sum_{k=1}^{6} 3 \cdot 2^{\,k-1}\)</div>
+    <span class="concept-tag">Geometric Series</span>
+    <div class="solution">
+        <div class="solution-step">\(a_1 = 3,\;\; r = 2,\;\; n = 6\).</div>
+        <div class="solution-step">\(S_6 = 3 \cdot \dfrac{1 - 2^6}{1 - 2} = 3 \cdot \dfrac{1 - 64}{-1} = 3 \cdot 63 = 189\).</div>
+        <div class="solution-step"><em>Check by adding: \(3 + 6 + 12 + 24 + 48 + 96 = 189\). ✓</em></div>
+    </div>
+    <div class="final-answer">\(S_6 = 189\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 19</div>
+    <div class="problem-text">\(S_5\) for \(a_1 = 3,\; r = -2\).</div>
+    <span class="concept-tag">Geometric Series</span>
+    <span class="concept-tag">Negative Ratio</span>
+    <div class="solution">
+        <div class="solution-step">\(S_5 = 3 \cdot \dfrac{1 - (-2)^5}{1 - (-2)} = 3 \cdot \dfrac{1 - (-32)}{3} = 3 \cdot \dfrac{33}{3} = 33\).</div>
+        <div class="solution-step"><em>Check: \(3 + (-6) + 12 + (-24) + 48 = 33\). ✓</em></div>
+    </div>
+    <div class="final-answer">\(S_5 = 33\)</div>
+</div>
+
+<!-- ============================ PART F ============================ -->
+<div class="part-header">Part F — Application</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 20</div>
+    <div class="problem-text">Theater: row 1 has 25 seats, row 2 has 28, row 3 has 31, … (each row +3 seats). (a) Seats in row 15? (b) Total seats in first 20 rows?</div>
+    <span class="concept-tag">Arithmetic Application</span>
+    <span class="concept-tag">Modeling</span>
+    <div class="solution">
+        <div class="solution-step"><strong>Identify:</strong> Each row increases by a fixed amount → <em>arithmetic</em> with \(a_1 = 25,\; d = 3\).</div>
+        <div class="solution-step"><strong>(a)</strong> Seats in row 15 = \(a_{15} = 25 + (15-1)(3) = 25 + 42 = 67\) seats.</div>
+        <div class="solution-step"><strong>(b)</strong> First find \(a_{20} = 25 + (19)(3) = 25 + 57 = 82\) seats.</div>
+        <div class="solution-step">\(S_{20} = \dfrac{20(a_1 + a_{20})}{2} = \dfrac{20(25 + 82)}{2} = 10 \cdot 107 = 1070\) seats.</div>
+    </div>
+    <div class="final-answer">(a) 67 seats &nbsp;·&nbsp; (b) 1,070 seats total</div>
+</div>
+
+<div class="footer">
+    Created by Newton School 2026-04-25 &copy; Copyright<br>
+    2175 Lemoine Ave Suite 304, Fort Lee, NJ 07650 &nbsp;·&nbsp; (201) 252-7252 &nbsp;·&nbsp; www.newtonschool.net
+</div>
+
+</div>
+
+</body>
+</html>

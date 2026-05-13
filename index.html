@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<!--
+  Newton School · Student Portal · Celine Jee
+  Theme: peach #ff9a76 · Kenny portal v2
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Celine Jee · Newton School Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--s:#ff9a76;--ss:#fff4ef;--sd:#d96b3a;--ink:#1a1a1a;--soft:#555;--bg:#fffaf7;--line:#e8e8e8;--serif:'Playfair Display',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6}
+body.modal-open{overflow:hidden}
+.wrap{max-width:680px;margin:0 auto;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.05)}
+.head{text-align:center;padding:48px 32px 24px;border-bottom:3px double var(--s)}
+.head .school{font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--s);font-weight:600;margin-bottom:12px}
+.head h1{font-family:var(--serif);font-size:42px;font-weight:700;line-height:1.1;margin-bottom:6px}
+.head .sub{font-family:var(--serif);font-style:italic;font-size:16px;color:var(--soft)}
+.head .info{margin-top:18px;font-size:12px;color:var(--soft);letter-spacing:.05em}
+.head .info span{margin:0 8px}
+section{padding:28px 32px;border-bottom:1px solid var(--line)}
+.lbl{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--s);font-weight:600;margin-bottom:8px}
+section h2{font-family:var(--serif);font-size:24px;font-weight:700;margin-bottom:12px}
+ul.tl{list-style:none;padding-left:16px;border-left:2px solid var(--s)}
+ul.tl li{padding:10px 0 10px 16px;position:relative;font-size:13px;display:flex;align-items:baseline;flex-wrap:wrap}
+ul.tl li::before{content:"";position:absolute;left:-22px;top:16px;width:8px;height:8px;border-radius:50%;background:var(--s)}
+.dt{font-weight:600;color:var(--s);margin-right:8px;white-space:nowrap;flex-shrink:0}
+.pl{font-weight:500;color:var(--ink);text-decoration:none;border-bottom:1px solid transparent;transition:all .15s;cursor:pointer}
+.pl:hover{color:var(--s);border-bottom-color:var(--s)}
+.badge{display:inline-block;margin-left:6px;font-size:10px;font-weight:600;letter-spacing:.05em;background:var(--ss);color:var(--sd);border-radius:3px;padding:1px 5px;vertical-align:middle}
+.fin{background:var(--s);color:#fff;font-size:9px;letter-spacing:.08em}
+.note{background:var(--bg);padding:16px 20px;border-radius:8px;border-left:3px solid var(--s);margin-top:12px;font-style:italic;color:var(--ink);font-size:14px;line-height:1.7}
+footer{text-align:center;padding:32px;font-size:11px;color:var(--soft)}
+footer .cr{margin-top:8px;font-style:italic}
+.mo{position:fixed;inset:0;background:rgba(20,10,5,.78);display:none;align-items:center;justify-content:center;z-index:1000;padding:20px}
+.mo.open{display:flex}
+.mb{background:#fff;border-radius:12px;width:92vw;max-width:1100px;height:92vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.mh{padding:10px 16px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;font-size:14px;color:var(--soft);flex-shrink:0}
+.mhl{display:flex;align-items:center;gap:10px;min-width:0}
+.mt{font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mesc{font-size:11px;opacity:.6;white-space:nowrap}
+.mc{background:transparent;border:none;font-size:22px;cursor:pointer;color:var(--soft);padding:0 6px;flex-shrink:0;line-height:1}
+.mc:hover{color:var(--s)}
+.mif{flex:1;border:none;width:100%}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="head">
+    <div class="school">Newton School</div>
+    <h1>Celine Jee</h1>
+    <div class="sub">Pre-Calculus</div>
+    <div class="info">
+      <span>Grade 9</span><span>&middot;</span><span>Holy Angels</span><span>&middot;</span><span>Mr. Kenny</span>
+    </div>
+  </header>
+
+  <section>
+    <div class="lbl">Lessons</div>
+    <h2>Apr &ndash; May 2026</h2>
+    <ul class="tl">
+      <li><span class="dt">5/2</span><a class="pl" data-src="2026-05-02/CelineJee-2026-05-02-PreCalculus_Homework-InfiniteGeometricSeries_Worksheet.pdf">Infinite Geometric Series &mdash; Worksheet</a><span class="badge">PDF</span><span class="badge fin">FINAL</span></li>
+      <li><span class="dt">5/2</span><a class="pl" data-src="2026-05-02/CelineJee-2026-05-02-PreCalculus_Homework-InfiniteGeometricSeries_AnswerKey.pdf">Infinite Geometric Series &mdash; Answer Key</a><span class="badge">PDF</span></li>
+      <li><span class="dt">4/25</span><a class="pl" data-src="2026-04-25/CelineJee-2026-04-25-PreCalculus_Homework-ArithmeticGeometricSequencesAndSums_Worksheet.pdf">Sequences &amp; Series &mdash; Worksheet</a><span class="badge">PDF</span></li>
+      <li><span class="dt">4/25</span><a class="pl" data-src="2026-04-25/CelineJee-2026-04-25-PreCalculus_Homework-ArithmeticGeometricSequencesAndSums_AnswerKey.pdf">Sequences &amp; Series &mdash; Answer Key</a><span class="badge">PDF</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="lbl">From Mr. Kenny</div>
+    <h2>A note</h2>
+    <div class="note">
+      "Celine &mdash; You tackled sequences, series, and infinite sums with curiosity and care. Keep going &mdash; Pre-Calc is just the beginning. Thank you for studying with us. &mdash; Kenny"
+    </div>
+  </section>
+
+  <footer>
+    <div>Newton School &middot; Fort Lee, NJ</div>
+    <div class="cr">&copy; 2026 &middot; Made with care for Celine Jee</div>
+  </footer>
+</div>
+
+<div class="mo" id="mo">
+  <div class="mb">
+    <div class="mh">
+      <div class="mhl"><span class="mt" id="mt"></span><span class="mesc">ESC to close</span></div>
+      <button class="mc" id="mc" aria-label="Close">&times;</button>
+    </div>
+    <iframe class="mif" id="mif" src="about:blank"></iframe>
+  </div>
+</div>
+
+<script>
+const mo=document.getElementById('mo'),mif=document.getElementById('mif'),mt=document.getElementById('mt');
+const open=(src,lbl)=>{mif.src=src;mt.textContent=lbl;mo.classList.add('open');document.body.classList.add('modal-open')};
+const close=()=>{mo.classList.remove('open');document.body.classList.remove('modal-open');mif.src='about:blank'};
+document.querySelectorAll('.pl').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(a.dataset.src,a.textContent.trim())}));
+document.getElementById('mc').addEventListener('click',close);
+mo.addEventListener('click',e=>{if(e.target===mo)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+</script>
+</body>
+</html>

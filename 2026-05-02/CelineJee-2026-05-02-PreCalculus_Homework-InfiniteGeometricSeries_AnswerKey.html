@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Answer Key — Pre-Calculus Homework: Infinite Geometric Series — Celine Jee (2026-05-02)</title>
+<script>
+window.MathJax = {
+    tex: { inlineMath: [['$','$'], ['\\(','\\)']] },
+    startup: { ready: () => { MathJax.startup.defaultReady(); } }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>
+/* base-print.css */
+@page { size: letter; margin: 0.5in; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fafafa; }
+body { font-family: 'Century Schoolbook', 'Times New Roman', serif; color: #000; }
+.page { max-width: 720px; margin: 0 auto; padding: 70px 50px 40px 50px; background: #fff; }
+.page-break { page-break-before: always; break-before: page; }
+@media print {
+    html, body { background: #fff; }
+    .page { max-width: none; padding: 0.7in 0.6in 0.5in 0.6in; margin: 0; box-shadow: none; }
+    .problem, .answer-block, .reminder, .parent-note, .example, .word-problem { page-break-inside: avoid; break-inside: avoid; }
+    .part-header, .directions, .problem-header, h1, h2, h3 { page-break-after: avoid; break-after: avoid; }
+    .page-break { page-break-before: always; break-before: page; }
+}
+
+/* theme-girl.css */
+:root {
+    --color-primary: #c2185b;
+    --color-primary-dark: #880e4f;
+    --color-accent: #7b1fa2;
+    --color-header-border: #c2185b;
+    --color-final-answer: #2e7d32;
+    --color-warning: #d84315;
+    --color-tag-bg: transparent;
+    --color-tag-border: #c2185b;
+    --color-tag-text: #c2185b;
+    --color-muted: #555;
+    --color-rule: #ccc;
+}
+
+/* level-high.css */
+body { font-family: 'Source Serif Pro', 'Georgia', 'Times New Roman', serif; font-size: 10pt; line-height: 1.55; }
+h1, h2, h3, .part-header { font-family: 'Libre Baskerville', 'Georgia', serif; }
+.header { text-align: center; padding-bottom: 10px; margin-bottom: 16px; border-bottom: 2px solid var(--color-header-border); }
+.school-name { font-size: 9pt; letter-spacing: 4px; color: var(--color-primary); font-weight: bold; }
+.subject-tag, .key-tag { display: inline-block; padding: 2px 10px; font-size: 8pt; letter-spacing: 2px; margin: 5px 3px 7px 3px; font-weight: bold; }
+.subject-tag { border: 1.5px solid var(--color-primary); color: var(--color-primary); }
+.key-tag { border: 1.5px solid var(--color-warning); color: var(--color-warning); }
+h1 { font-size: 15pt; margin: 6px 0 8px 0; font-weight: bold; line-height: 1.3; }
+.info { display: flex; justify-content: space-between; font-size: 10pt; margin-top: 6px; }
+.standard { font-size: 8pt; font-style: italic; margin-top: 4px; color: var(--color-muted); }
+.part-header { font-size: 13pt; font-weight: bold; color: var(--color-primary); margin: 18px 0 6px 0; padding-bottom: 3px; border-bottom: 1.5px solid var(--color-primary); }
+.footer { text-align: center; font-size: 8pt; color: #666; border-top: 1px solid var(--color-rule); margin-top: 20px; padding-top: 6px; }
+
+.answer-block { margin: 12px 0; padding: 9px 13px; border: 1px solid #ddd; border-radius: 4px; }
+.problem-header { font-weight: bold; color: var(--color-primary); font-size: 11pt; margin-bottom: 5px; }
+.problem-text { font-size: 9.5pt; padding: 5px 9px; background: #f7f7f7; border-left: 3px solid #bbb; margin-bottom: 6px; line-height: 1.5; }
+.concept-tag { display: inline-block; font-size: 8pt; padding: 1px 7px; margin: 2px 3px 5px 0; border: 1px solid var(--color-tag-border); color: var(--color-tag-text); border-radius: 10px; }
+.solution { margin: 5px 0; padding-left: 8px; border-left: 3px solid var(--color-final-answer); }
+.solution-step { margin: 3px 0; font-size: 9.5pt; line-height: 1.55; }
+.final-answer { display: inline-block; border: 2px solid var(--color-final-answer); color: var(--color-final-answer); font-weight: bold; padding: 3px 11px; border-radius: 4px; margin-top: 5px; font-size: 10.5pt; }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+<div class="header">
+    <div class="school-name">NEWTON SCHOOL</div>
+    <div class="subject-tag">PRE-CALCULUS</div>
+    <span class="key-tag">ANSWER KEY</span>
+    <h1>Infinite Geometric Series:<br>Convergence, Sums &amp; Repeating Decimals</h1>
+    <div class="info">
+        <span><strong>Student:</strong> Celine Jee</span>
+        <span><strong>Date:</strong> 2026-05-02</span>
+    </div>
+    <div class="standard"><strong>Standard:</strong> CCSS.MATH.CONTENT.HSA-SSE.B.4 — Convergence test, sum of an infinite geometric series, repeating decimals as fractions.</div>
+</div>
+
+<!-- ============================ PART A ============================ -->
+<div class="part-header">Part A — Convergence Test</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 1</div>
+    <div class="problem-text">\(\displaystyle\sum_{n=1}^{\infty}\, \left(\dfrac{1}{2}\right)^{n-1}\) — converges or diverges?</div>
+    <span class="concept-tag">|r| &lt; 1</span>
+    <span class="concept-tag">Convergent</span>
+    <div class="solution">
+        <div class="solution-step">Identify: \(a_1 = 1,\; r = \dfrac{1}{2}\).</div>
+        <div class="solution-step">Test: \(\;|r| = \dfrac{1}{2} &lt; 1\) &nbsp; ✓ &nbsp; converges.</div>
+        <div class="solution-step">(Bonus: \(S_{\infty} = \dfrac{1}{1 - 1/2} = 2\).)</div>
+    </div>
+    <div class="final-answer">Converges &nbsp; (\(|r| = \tfrac{1}{2} &lt; 1\))</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 2</div>
+    <div class="problem-text">\(\displaystyle\sum_{n=1}^{\infty}\, 4 \cdot \left(\dfrac{5}{2}\right)^{n-1}\) — converges or diverges?</div>
+    <span class="concept-tag">|r| ≥ 1</span>
+    <span class="concept-tag">Divergent</span>
+    <div class="solution">
+        <div class="solution-step">Identify: \(a_1 = 4,\; r = \dfrac{5}{2} = 2.5\).</div>
+        <div class="solution-step">Test: \(\;|r| = 2.5 \ge 1\) &nbsp; ✗ &nbsp; diverges.</div>
+        <div class="solution-step">No finite sum exists — terms keep growing.</div>
+    </div>
+    <div class="final-answer">Diverges &nbsp; (\(|r| = \tfrac{5}{2} \ge 1\))</div>
+</div>
+
+</div>
+
+<!-- ============================ PAGE 2 ============================ -->
+<div class="page page-break">
+
+<!-- ============================ PART B ============================ -->
+<div class="part-header">Part B — Find the Infinite Sum</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 3</div>
+    <div class="problem-text">\(a_1 = 10,\; r = \dfrac{1}{5}\). Find \(S_{\infty}\).</div>
+    <span class="concept-tag">Direct Substitution</span>
+    <div class="solution">
+        <div class="solution-step">\(|r| = \tfrac{1}{5} &lt; 1\) — series converges.</div>
+        <div class="solution-step">\(S_{\infty} = \dfrac{a_1}{1-r} = \dfrac{10}{1 - \tfrac{1}{5}} = \dfrac{10}{\tfrac{4}{5}}\).</div>
+        <div class="solution-step">\(= 10 \cdot \dfrac{5}{4} = \dfrac{50}{4} = \dfrac{25}{2}\).</div>
+    </div>
+    <div class="final-answer">\(S_{\infty} = \dfrac{25}{2}\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 4</div>
+    <div class="problem-text">\(a_1 = 27,\; r = -\dfrac{1}{3}\). Find \(S_{\infty}\).</div>
+    <span class="concept-tag">Negative \(r\)</span>
+    <div class="solution">
+        <div class="solution-step">\(|r| = \tfrac{1}{3} &lt; 1\) — converges.</div>
+        <div class="solution-step">\(1 - r = 1 - \left(-\dfrac{1}{3}\right) = \dfrac{4}{3}\) &nbsp; <em>(careful with the double negative).</em></div>
+        <div class="solution-step">\(S_{\infty} = \dfrac{27}{\tfrac{4}{3}} = 27 \cdot \dfrac{3}{4} = \dfrac{81}{4}\).</div>
+    </div>
+    <div class="final-answer">\(S_{\infty} = \dfrac{81}{4}\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 5</div>
+    <div class="problem-text">\(\displaystyle\sum_{k=1}^{\infty}\, 6 \cdot (0.4)^{\,k-1}\). Find the sum.</div>
+    <span class="concept-tag">Decimal \(r\)</span>
+    <div class="solution">
+        <div class="solution-step">Identify: \(a_1 = 6,\; r = 0.4 = \tfrac{2}{5}\).</div>
+        <div class="solution-step">\(|r| = 0.4 &lt; 1\) — converges.</div>
+        <div class="solution-step">\(S_{\infty} = \dfrac{6}{1 - 0.4} = \dfrac{6}{0.6} = 10\).</div>
+    </div>
+    <div class="final-answer">\(S_{\infty} = 10\)</div>
+</div>
+
+</div>
+
+<!-- ============================ PAGE 3 ============================ -->
+<div class="page page-break">
+
+<!-- ============================ PART C ============================ -->
+<div class="part-header">Part C — Find a Missing Quantity</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 6</div>
+    <div class="problem-text">\(a_1 = 12,\; S_{\infty} = 18\). Find \(r\).</div>
+    <span class="concept-tag">Solve for \(r\)</span>
+    <div class="solution">
+        <div class="solution-step">Set up: \(\;18 = \dfrac{12}{1 - r}\).</div>
+        <div class="solution-step">Cross-multiply: \(\;18(1 - r) = 12\) &nbsp; \(\Rightarrow\) &nbsp; \(1 - r = \dfrac{12}{18} = \dfrac{2}{3}\).</div>
+        <div class="solution-step">\(r = 1 - \dfrac{2}{3} = \dfrac{1}{3}\). &nbsp; Check: \(|r| = \tfrac{1}{3} &lt; 1\) ✓.</div>
+    </div>
+    <div class="final-answer">\(r = \dfrac{1}{3}\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 7</div>
+    <div class="problem-text">\(a_2 = 6,\; a_3 = 2\). Show convergence and find \(S_{\infty}\).</div>
+    <span class="concept-tag">Find \(r\), then \(a_1\)</span>
+    <span class="concept-tag">Convergence Check</span>
+    <div class="solution">
+        <div class="solution-step"><strong>Step 1 — find \(r\):</strong> \(\;r = \dfrac{a_3}{a_2} = \dfrac{2}{6} = \dfrac{1}{3}\).</div>
+        <div class="solution-step"><strong>Step 2 — convergence:</strong> \(|r| = \tfrac{1}{3} &lt; 1\) ✓ &nbsp; converges.</div>
+        <div class="solution-step"><strong>Step 3 — find \(a_1\):</strong> \(\;a_2 = a_1 \cdot r \;\Rightarrow\; a_1 = \dfrac{a_2}{r} = \dfrac{6}{1/3} = 18\).</div>
+        <div class="solution-step"><strong>Step 4 — apply formula:</strong> \(\;S_{\infty} = \dfrac{18}{1 - 1/3} = \dfrac{18}{2/3} = 27\).</div>
+    </div>
+    <div class="final-answer">Converges; \(\;S_{\infty} = 27\)</div>
+</div>
+
+<!-- ============================ PART D ============================ -->
+<div class="part-header">Part D — Repeating Decimals as Fractions</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 8</div>
+    <div class="problem-text">Express \(0.\overline{5}\) as a fraction.</div>
+    <span class="concept-tag">Repeating Decimal</span>
+    <span class="concept-tag">1-digit Repeat</span>
+    <div class="solution">
+        <div class="solution-step">Write as a series: \(\;0.\overline{5} = 0.5 + 0.05 + 0.005 + \cdots\)</div>
+        <div class="solution-step">Identify: \(\;a_1 = 0.5 = \dfrac{1}{2},\; r = 0.1 = \dfrac{1}{10}\). &nbsp; \(|r| &lt; 1\) ✓.</div>
+        <div class="solution-step">\(S_{\infty} = \dfrac{1/2}{1 - 1/10} = \dfrac{1/2}{9/10} = \dfrac{1}{2} \cdot \dfrac{10}{9} = \dfrac{10}{18} = \dfrac{5}{9}\).</div>
+    </div>
+    <div class="final-answer">\(0.\overline{5} = \dfrac{5}{9}\)</div>
+</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 9</div>
+    <div class="problem-text">Express \(0.\overline{27}\) as a fraction.</div>
+    <span class="concept-tag">Repeating Decimal</span>
+    <span class="concept-tag">2-digit Repeat</span>
+    <div class="solution">
+        <div class="solution-step">Series: \(\;0.\overline{27} = 0.27 + 0.0027 + 0.000027 + \cdots\)</div>
+        <div class="solution-step">Identify: \(\;a_1 = \dfrac{27}{100},\; r = \dfrac{1}{100}\) &nbsp; <em>(2-digit cycle ⇒ \(r = 10^{-2}\))</em>.</div>
+        <div class="solution-step">\(S_{\infty} = \dfrac{27/100}{1 - 1/100} = \dfrac{27/100}{99/100} = \dfrac{27}{99} = \dfrac{3}{11}\).</div>
+    </div>
+    <div class="final-answer">\(0.\overline{27} = \dfrac{3}{11}\)</div>
+</div>
+
+</div>
+
+<!-- ============================ PAGE 4 ============================ -->
+<div class="page page-break">
+
+<!-- ============================ PART E ============================ -->
+<div class="part-header">Part E — Application</div>
+
+<div class="answer-block">
+    <div class="problem-header">Problem 10</div>
+    <div class="problem-text">A super-ball is dropped from <strong>20 ft</strong>, rebounding to <strong>75%</strong> of the previous height each bounce. Find the total vertical distance traveled.</div>
+    <span class="concept-tag">Bouncing Ball</span>
+    <span class="concept-tag">Up + Down Pairing</span>
+    <div class="solution">
+        <div class="solution-step"><strong>Step 1 — picture the motion.</strong> The ball drops 20 ft <em>once</em>; then every bounce contributes both an "up" rise and a matching "down" fall of the same height.</div>
+        <div class="solution-step"><strong>Heights of successive bounces:</strong> \(\;20(0.75),\; 20(0.75)^2,\; 20(0.75)^3, \ldots\) &nbsp; \(=\; 15,\; 11.25,\; 8.4375,\; \ldots\)</div>
+        <div class="solution-step"><strong>Step 2 — total distance.</strong>
+            \[
+            D \;=\; \underbrace{20}_{\text{first drop}} \;+\; 2\underbrace{\sum_{n=1}^{\infty} 20\,(0.75)^n}_{\text{bounce up + down}}
+            \]
+        </div>
+        <div class="solution-step">The bouncing series has \(a_1 = 20(0.75) = 15\) and \(r = 0.75\).</div>
+        <div class="solution-step">\(\;\displaystyle\sum_{n=1}^{\infty} 20\,(0.75)^n = \dfrac{15}{1 - 0.75} = \dfrac{15}{0.25} = 60\) ft.</div>
+        <div class="solution-step"><strong>Step 3 — combine.</strong> &nbsp; \(D = 20 + 2(60) = 20 + 120 = 140\) ft.</div>
+    </div>
+    <div class="final-answer">Total distance \(= 140\) ft</div>
+</div>
+
+<div class="footer">
+    Created by Newton School 2026-05-02 &copy; Copyright<br>
+    2175 Lemoine Ave Suite 304, Fort Lee, NJ 07650 &nbsp;·&nbsp; (201) 252-7252 &nbsp;·&nbsp; www.newtonschool.net
+</div>
+
+</div>
+
+</body>
+</html>

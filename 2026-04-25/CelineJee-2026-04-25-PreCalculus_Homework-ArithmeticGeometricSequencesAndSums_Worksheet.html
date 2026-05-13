@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pre-Calculus Homework: Arithmetic & Geometric Sequences and Series — Celine Jee (2026-04-25)</title>
+<script>
+window.MathJax = {
+    tex: { inlineMath: [['$','$'], ['\\(','\\)']] },
+    startup: { ready: () => { MathJax.startup.defaultReady(); } }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>
+/* base-print.css */
+@page { size: letter; margin: 0.5in; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fafafa; }
+body { font-family: 'Century Schoolbook', 'Times New Roman', serif; color: #000; }
+.page { max-width: 720px; margin: 0 auto; padding: 70px 50px 40px 50px; background: #fff; }
+.page-break { page-break-before: always; break-before: page; }
+@media print {
+    html, body { background: #fff; }
+    .page { max-width: none; padding: 0.7in 0.6in 0.5in 0.6in; margin: 0; box-shadow: none; }
+    .problem, .answer-block, .reminder, .parent-note, .example, .word-problem { page-break-inside: avoid; break-inside: avoid; }
+    .part-header, .directions, .problem-header, h1, h2, h3 { page-break-after: avoid; break-after: avoid; }
+    .page-break { page-break-before: always; break-before: page; }
+}
+
+/* theme-girl.css */
+:root {
+    --color-primary: #c2185b;
+    --color-primary-dark: #880e4f;
+    --color-accent: #7b1fa2;
+    --color-header-border: #c2185b;
+    --color-final-answer: #2e7d32;
+    --color-warning: #d84315;
+    --color-parent-note: #6a1b9a;
+    --color-tag-bg: transparent;
+    --color-tag-border: #c2185b;
+    --color-tag-text: #c2185b;
+    --color-muted: #555;
+    --color-rule: #ccc;
+}
+
+/* level-high.css */
+body { font-family: 'Source Serif Pro', 'Georgia', 'Times New Roman', serif; font-size: 10.5pt; line-height: 1.55; }
+h1, h2, h3, .part-header { font-family: 'Libre Baskerville', 'Georgia', serif; }
+.header { text-align: center; padding-bottom: 10px; margin-bottom: 16px; border-bottom: 2px solid var(--color-header-border); }
+.school-name { font-size: 9pt; letter-spacing: 4px; color: var(--color-primary); font-weight: bold; }
+.subject-tag, .key-tag { display: inline-block; padding: 2px 10px; font-size: 8pt; letter-spacing: 2px; margin: 5px 3px 7px 3px; font-weight: bold; }
+.subject-tag { border: 1.5px solid var(--color-primary); color: var(--color-primary); }
+h1 { font-size: 16pt; margin: 6px 0 8px 0; font-weight: bold; line-height: 1.3; }
+.info { display: flex; justify-content: space-between; font-size: 10pt; margin-top: 6px; }
+.standard { font-size: 8pt; font-style: italic; margin-top: 4px; color: var(--color-muted); }
+.part-header { font-size: 13pt; font-weight: bold; color: var(--color-primary); margin: 22px 0 6px 0; padding-bottom: 3px; border-bottom: 1.5px solid var(--color-primary); }
+.directions { font-size: 10pt; font-style: italic; color: #333; margin-bottom: 12px; line-height: 1.5; }
+.directions strong { color: #000; font-style: normal; }
+.problem { margin: 14px 0; font-size: 10.5pt; line-height: 1.6; padding-left: 8px; border-left: 3px solid var(--color-primary); }
+.q-num { display: inline-block; min-width: 26px; font-weight: bold; color: var(--color-primary); }
+.ans-line { display: inline-block; border-bottom: 1.5px solid #000; min-width: 80px; height: 18px; margin: 0 4px; vertical-align: bottom; }
+.work-space { min-height: 110px; margin-left: 24px; margin-top: 6px; }
+.word-problem .work-space { min-height: 150px; }
+.concept-box { border: 1.5px solid var(--color-accent); background: transparent; padding: 10px 14px; margin: 12px 0; font-size: 10pt; border-left-width: 4px; }
+.concept-box .title { font-weight: bold; color: var(--color-accent); margin-bottom: 4px; }
+.footer { text-align: center; font-size: 8pt; color: #666; border-top: 1px solid var(--color-rule); margin-top: 20px; padding-top: 6px; }
+.formula-list { font-size: 10pt; line-height: 1.8; }
+.formula-list li { margin-bottom: 3px; }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+<div class="header">
+    <div class="school-name">NEWTON SCHOOL</div>
+    <div class="subject-tag">PRE-CALCULUS</div>
+    <h1>Arithmetic &amp; Geometric Sequences and Series:<br>Explicit Rules &amp; Finite Sums</h1>
+    <div class="info">
+        <span><strong>Student:</strong> Celine Jee</span>
+        <span><strong>Date:</strong> 2026-04-25</span>
+    </div>
+    <div class="standard"><strong>Standard:</strong> CCSS.MATH.CONTENT.HSF-BF.A.2 / HSA-SSE.B.4 — Write arithmetic and geometric sequences both recursively and with an explicit formula; derive and use the formula for the sum of a finite geometric series.</div>
+</div>
+
+<div class="concept-box">
+    <div class="title">Quick Reference — Today's Formulas</div>
+    <ul class="formula-list">
+        <li><strong>Arithmetic explicit:</strong> \(a_n = a_1 + (n-1)d\)</li>
+        <li><strong>Geometric explicit:</strong> \(a_n = a_1 \cdot r^{\,n-1}\)</li>
+        <li><strong>Arithmetic series sum:</strong> \(S_n = \dfrac{n(a_1 + a_n)}{2}\)</li>
+        <li><strong>Geometric series sum:</strong> \(S_n = a_1 \cdot \dfrac{1 - r^n}{1 - r}\quad (r \neq 1)\)</li>
+    </ul>
+</div>
+
+<!-- ============================ PART A ============================ -->
+<div class="part-header">Part A — Arithmetic Sequences (Find the Rule and a Term)</div>
+<div class="directions"><strong>Directions:</strong> For each arithmetic sequence, write a rule for \(a_n\) (explicit formula) and use it to find \(a_{20}\).</div>
+
+<div class="problem">
+    <span class="q-num">1.</span> \(\;12,\; 20,\; 28,\; 36,\; \ldots\)
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">2.</span> \(\;7,\; 12,\; 17,\; 22,\; \ldots\)
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">3.</span> \(\;51,\; 48,\; 45,\; 42,\; \ldots\)
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">4.</span> \(\;86,\; 79,\; 72,\; 65,\; \ldots\)
+    <div class="work-space"></div>
+</div>
+
+</div>
+
+<!-- ============================ PAGE 2 ============================ -->
+<div class="page page-break">
+
+<!-- ============================ PART B ============================ -->
+<div class="part-header">Part B — Geometric Sequences (Find the Rule and a Term)</div>
+<div class="directions"><strong>Directions:</strong> Each problem gives \(a_1\) and the common ratio \(r\). Write a rule for \(a_n\) and use it to find \(a_8\).</div>
+
+<div class="problem">
+    <span class="q-num">5.</span> \(a_1 = 5,\; r = 3\)
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">6.</span> \(a_1 = 4,\; r = 2\)
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">7.</span> \(a_1 = 192,\; r = \dfrac{1}{2}\)
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">8.</span> \(a_1 = 6,\; r = -2\)
+    <div class="work-space"></div>
+</div>
+
+</div>
+
+<!-- ============================ PAGE 3 ============================ -->
+<div class="page page-break">
+
+<!-- ============================ PART C ============================ -->
+<div class="part-header">Part C — Find the Rule from Given Terms</div>
+<div class="directions"><strong>Directions:</strong> Use the two given terms to find \(a_1\) and \(d\) (or \(r\)). Then write the explicit rule \(a_n\). <em>Set up two equations and subtract — just like we did in class.</em></div>
+
+<div class="problem">
+    <span class="q-num">9.</span> Arithmetic sequence: \(a_5 = 41,\; a_{10} = 96\). Find \(a_n\).
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">10.</span> Arithmetic sequence: \(a_7 = 58,\; a_{11} = 94\). Find \(a_n\).
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">11.</span> Geometric sequence: \(a_2 = 28,\; a_5 = 1792\). Find \(a_n\).
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">12.</span> Geometric sequence: \(a_2 = 6,\; a_5 = 162\). Find \(a_n\).
+    <div class="work-space"></div>
+</div>
+
+</div>
+
+<!-- ============================ PAGE 4 ============================ -->
+<div class="page page-break">
+
+<!-- ============================ PART D ============================ -->
+<div class="part-header">Part D — Arithmetic Series (Finite Sums)</div>
+<div class="directions"><strong>Directions:</strong> Find each sum. Use \(S_n = \dfrac{n(a_1+a_n)}{2}\) — find \(a_1\) and \(a_n\) first, then plug in.</div>
+
+<div class="problem">
+    <span class="q-num">13.</span> \(\displaystyle\sum_{i=1}^{20}\,(3i + 5)\)
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">14.</span> \(\displaystyle\sum_{i=1}^{12}\,(6i - 2)\)
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">15.</span> \(\displaystyle\sum_{i=1}^{23}\,(-4i - 1)\)
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">16.</span> Find \(\,1 + 2 + 3 + \cdots + 100\). <em>(The famous Gauss problem.)</em>
+    <div class="work-space"></div>
+</div>
+
+</div>
+
+<!-- ============================ PAGE 5 ============================ -->
+<div class="page page-break">
+
+<!-- ============================ PART E ============================ -->
+<div class="part-header">Part E — Geometric Series (Finite Sums)</div>
+<div class="directions"><strong>Directions:</strong> Find each sum using \(S_n = a_1 \cdot \dfrac{1 - r^n}{1 - r}\). Identify \(a_1\), \(r\), and \(n\) first.</div>
+
+<div class="problem">
+    <span class="q-num">17.</span> \(\displaystyle\sum_{k=1}^{10}\,4 \cdot 3^{\,k-1}\)
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">18.</span> \(\displaystyle\sum_{k=1}^{6}\,3 \cdot 2^{\,k-1}\)
+    <div class="work-space"></div>
+</div>
+
+<div class="problem">
+    <span class="q-num">19.</span> Find \(S_5\) for the geometric sequence with \(a_1 = 3\) and \(r = -2\).
+    <div class="work-space"></div>
+</div>
+
+<!-- ============================ PART F ============================ -->
+<div class="part-header">Part F — Application</div>
+<div class="directions"><strong>Directions:</strong> Decide whether the situation is arithmetic or geometric, then solve.</div>
+
+<div class="problem word-problem">
+    <span class="q-num">20.</span> A small theater has <strong>25</strong> seats in row 1, <strong>28</strong> seats in row 2, <strong>31</strong> seats in row 3, and so on — each row has 3 more seats than the row before it.
+    <ul style="margin: 6px 0 6px 18px; line-height: 1.6;">
+        <li><strong>(a)</strong> How many seats are in row 15?</li>
+        <li><strong>(b)</strong> What is the total number of seats in the first 20 rows?</li>
+    </ul>
+    <div class="work-space"></div>
+</div>
+
+<div class="footer">
+    Created by Newton School 2026-04-25 &copy; Copyright<br>
+    2175 Lemoine Ave Suite 304, Fort Lee, NJ 07650 &nbsp;·&nbsp; (201) 252-7252 &nbsp;·&nbsp; www.newtonschool.net
+</div>
+
+</div>
+
+</body>
+</html>
